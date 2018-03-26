@@ -1,6 +1,6 @@
 # Figma API Wrapper for Framer - Work in progress
 
-![Importing Figma artwork in Framer. Images on this prototype were requested using the new Figma API](https://i.imgur.com/2izbyZJ.gif)
+
 
 
 ### Documentation
